@@ -113,7 +113,7 @@
 					Display at startup[09] = 1 <i>(změna proti defaultní hodnotě 0)</i>
 					</p>
 				
-					<p>Připojené zařízení v tomto případě simuluje jednoduchý IO box, který pomocí 3 LED indikuje stavy na logických výstupech čítače. Bílým tlačítkem pak umožňuje generovat "výstup ze zařízený", který je přiveden na odpovídající vstup čítače. Veškeré signály jsou přivedeny vodiči k IO konektoru modulu. Konkrétně je propojení realizováno pěti vodiči: 3 výstupy, 1 vstup a společná zem. Ve skutečné aplikaci by místo tohoto IO boxu mohl být použit PLC, kontrolér robota nebo přímo technologické rozhraní nějakého stroje.
+					<p>Připojené zařízení v tomto případě simuluje jednoduchý IO box, který pomocí 3 LED indikuje stavy na logických výstupech čítače. Bílým tlačítkem pak umožňuje generovat "výstup ze zařízení", který je přiveden na odpovídající vstup čítače. Veškeré signály jsou přivedeny vodiči k IO konektoru modulu. Konkrétně je propojení realizováno pěti vodiči: 3 výstupy, 1 vstup a společná zem. Ve skutečné aplikaci by místo tohoto IO boxu mohl být použit PLC, kontrolér robota nebo přímo technologické rozhraní nějakého stroje.
 					</p>
 
 					<h3>Realizace</h3>					
@@ -145,7 +145,7 @@
 					<p>Ve skutečných měřících přípravcích, které bývají tvarově složité a neumožňují použití univerzálně dostupných normálů, se jako reference používá <b>ověřený referenční díl</b>, tj. díl přesně změřený jinými metodami. Naměřené rozměry je pak třeba přednastavit jako referenční pro použití se signálem PRESET.
 					</p>
 					
-					<p>V rámci našeho funkčního modelu bylo po vyjmutí bloku měrek v <b>kroku 2b)</b> provedeno předvedení stability systému zpětným vložením referenční měrky - na displeji je dle očekávání znovu zcela přesná jmenovitá hodnota 19,000. Při reálném měření resp. nastavování systému by byl tento krok samozřejmě neprováděl.
+					<p>V rámci našeho funkčního modelu bylo po vyjmutí bloku měrek v <b>kroku 2b)</b> provedeno předvedení stability systému zpětným vložením referenční měrky - na displeji je dle očekávání znovu zcela přesná jmenovitá hodnota 190,00. Při reálném měření resp. nastavování systému by byl tento krok samozřejmě neprováděl.
 					</p>
 					
 					<h4>3) Měření</h4>
@@ -166,14 +166,14 @@
 					</p>
 				
 					<h2>Závěrečné poznámky</h2>
-					<p>U aplikací realizovaných samotnými čítači s připojením pomocí logických IO se počítá s tím, že pro každou měřenou hodnotu bude použit jeden counter. Jen tak se dá rozumně realizovat nastavení Preset hodnot a tolerancí pro jednotlivé rozměry. Samozřejmě je výhodné připojit dva snímače na jeden modul v případě, že se měří v diferenciálním uspořádání se dvěma snímači pro jeden rozměr. Takové uspořádání se používá v situace, že nelze měřit proti pevnému bodu. Samotný PRESET signál lze snadno rozvést k odpovídajícím vstupů všech EJ-102 modulů. To je obecná vlastnost, která se konečně týká i jiných signálů přiváděných na vstupy.
+					<p>U aplikací realizovaných samotnými čítači s připojením pomocí logických IO se počítá s tím, že pro každou měřenou hodnotu bude použit jeden counter. Jen tak se dá rozumně realizovat nastavení Preset hodnot a tolerancí pro jednotlivé rozměry. Samozřejmě je výhodné připojit dva snímače na jeden modul v případě, že se měří v diferenciálním uspořádání se dvěma snímači pro jeden rozměr. Takové uspořádání se používá v situaci, že nelze měřit proti pevnému bodu. Samotný PRESET signál lze snadno rozvést k odpovídajícím vstupů všech EJ-102 modulů. To je obecná vlastnost, která se konečně týká i jiných signálů přiváděných na vstupy.
 					</p>
 					
-					<p>Co se týče výsledného posouzení měřeného dílu jako OK / NOT OK připoužití více counterů, lze pracovat buď s výstupy jednotlivých modulů (= rozměrů) a nebo s celkovým signálem ALLGO při správně nastaveném parametru ERR/ALLGO[10] = 1.
+					<p>Co se týče výsledného posouzení měřeného dílu jako OK / NOT OK při použití více counterů, lze pracovat buď s výstupy jednotlivých modulů (= rozměrů) a nebo s celkovým signálem ALLGO při správně nastaveném parametru ERR/ALLGO[10] = 1.
 					</p>
 					
 					<h2>Odkazy a další informace</h2>
-					<p><a href="EEgEhCounterApp.html">Aplikace s lineárními snímači a EG (EH) countery</a></p>
+					<p><a href="EgEhCounterApp.html">Aplikace s lineárními snímači a EG (EH) countery</a></p>
 					<p><a href="EjCounterApp.html">Nová řada lineárních snímačů a EJ counterů</a></p>
 					<p><a href="EjCounterInterface2.html">Připojení a komunikace EJ-counterů s prostředím, díl 2: Použití EJ-counterů s připojením přes datové USB rozhraní</a></p>
 				
@@ -199,7 +199,7 @@
                     <p>Obsah těchto stránek je určen pro poskytování aplikační podpory. Jde o prezentaci podrobnějších informací k některým produktům o demonstraci příkladů úspěšných řešení.
 					<br />  
 					Stránky poskytují doplňující informace k hlavním stránkám společnosti 
-					<a href="http://www.mitutoyo.cz" title="Email">www.mitutoyo.cz</a>.</p>                    
+					<a href="http://www.mitutoyo.eu/cz" title="Email">www.mitutoyo.eu/cz</a>.</p>                    
                 </div>
                 
                 <div class="span3" id="footerArea2">

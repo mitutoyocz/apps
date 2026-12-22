@@ -1,0 +1,49 @@
+<!--
+  Společná patička webu aplikační podpory Mitutoyo Česko.
+  Umístění v repozitáři: _includes/footer.html
+  Vložení do layoutu:    {% include footer.html %}
+
+  Kontakt, adresu i text upravujte jen zde, změna se projeví na všech stránkách.
+-->
+<footer class="site-footer">
+
+  <section class="footer-about">
+    <h3>O těchto stránkách</h3>
+    <p>
+      Obsah těchto stránek je určen pro poskytování aplikační podpory.
+      Jde o prezentaci podrobnějších informací k některým produktům
+      a demonstraci příkladů úspěšných řešení.<br>
+      Stránky poskytují doplňující informace k hlavním stránkám společnosti
+      <a href="https://www.mitutoyo.cz" title="Web společnosti Mitutoyo Česko">www.mitutoyo.cz</a>.
+    </p>
+  </section>
+
+  <section class="footer-contact">
+    <h3>Mitutoyo Česko s.r.o.</h3>
+    <ul>
+      <li>
+        Tel.:<br>
+        <a href="tel:+420702166237">+420 702 166 237</a>
+      </li>
+      <li>
+        Email:<br>
+        <!-- Na stránkách byly dva různé kontakty (scales@ a m.marusak@). Ponechán je obecný. -->
+        <a href="mailto:scales@mitutoyo.cz">scales@mitutoyo.cz</a>
+      </li>
+      <li>
+        Adresa:<br>
+        <address>
+          Dubská 1635<br>
+          415 01 Teplice<br>
+          Česká republika
+        </address>
+      </li>
+    </ul>
+  </section>
+
+  <p class="footer-copy">
+    Copyright &copy; 2017&ndash;{{ site.time | date: "%Y" }} Mitutoyo Česko s.r.o.
+    Všechna práva vyhrazena.
+  </p>
+
+</footer>

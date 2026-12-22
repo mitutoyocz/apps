@@ -131,13 +131,13 @@
 					</p>
 					<ul>
 						<li><b>výrazné zmenšení vyhodnocovací jednoty</b></li>
-						<li>zaměření celku na průmyslové nasazení (včetně požití i jako OEM systém)</li>
+						<li>zaměření celku na průmyslové nasazení (včetně použití i jako OEM systém)</li>
 						<li>možnost montáže vyhodnocovací jednotky na DIN lištu (vodorovně i svisle)</li>
 						<li>možnost komunikace s použitím <b>průmyslového ethernetu</b> (Profinet, EtherCat, Ethernet/IP)</li>
 						<li><b>zvýšená přesnost</b> celku proti předchozímu systému</li>
 						<li>zvýšená rychlost skenování na 3200 vzorků/sec</li>
 					</ul>
-					<p>Existuje ještě jeden významný rozdíl mezi novu a starou jednotkou, a to, že nová jednotka <b>nemá žádný displej a žádné ovládací prvky</b>. Má jen dvě signalizační LED pro indikaci napájení 24 V a chybového stavu (včetně stavu "žádný díl"). Počítá se s tím, že toto "průmyslové zařízení" bude zabudováno například někde v rozvaděči a zobrazení a ovládání bude realizováno vzdáleně. Základním rozhraním každé jednotky je USB, které je v režimu <i>CDC device</i>, tady díky driveru e na počítači jeví jako virtuálni COM port (VCP), přes který lze s jednotkou komunikovat jako se sériovým rozhraním s použitím definovaných ASCII příkazů.
+					<p>Existuje ještě jeden významný rozdíl mezi novou a starou jednotkou, a to, že nová jednotka <b>nemá žádný displej a žádné ovládací prvky</b>. Má jen dvě signalizační LED pro indikaci napájení 24 V a chybového stavu (včetně stavu "žádný díl"). Počítá se s tím, že toto "průmyslové zařízení" bude zabudováno například někde v rozvaděči a zobrazení a ovládání bude realizováno vzdáleně. Základním rozhraním každé jednotky je USB, které je v režimu <i>CDC device</i>, tady díky driveru e na počítači jeví jako virtuální COM port (VCP), přes který lze s jednotkou komunikovat jako se sériovým rozhraním s použitím definovaných ASCII příkazů.
 					</p>
 					
 					<p>Důležité je také to, že <b>celé zařízení svým provedením a funkčností zapadá do jednotného konceptu s dříve uvedenou řadou <a href="EjCounterApp.html">nových lineárních snímačů a jejich jednotek</a></b>.
@@ -158,7 +158,7 @@
 					</p>
 			
 					<h2>Komunikace s počítačem</h2>
-					<p>Použití virtuálího sériového portu (VCP) na reálném USB výstupu je totožné s rešení použitým u komunikačních jednotek EJ counterů a je dostatečně <a href="EjCounterInterface2.html">podrobně popsáno zde</a>.
+					<p>Použití virtuálího sériového portu (VCP) na reálném USB výstupu je totožné s řešení použitým u komunikačních jednotek EJ counterů a je dostatečně <a href="EjCounterInterface2.html">podrobně popsáno zde</a>.
 					</p>
 					<h3>Komunikační příkazy</h3>
 					<p>Všechny <a href="./docs/EJ_counter_USB_commands.pdf">příkazy pro komunikaci</a> jsou popsány v manuálu v kapitole USB communication format ve formátu data a odpověď..
@@ -204,7 +204,7 @@
 
 					<h2>Reálná úloha</h2>
 					<h4>▪ Počáteční nastavení</h4>
-					<p>Spouští se na <b>jednorázově</b> začátku po spustění programu. Nastavuje parametry LSM včetně způvobu vydávání hodnot.
+					<p>Spouští se na <b>jednorázově</b> začátku po spustění programu. Nastavuje parametry LSM včetně způsobu vydávání hodnot.
 					</p>
 					<hr />
 					<table class="withoutBorder">
@@ -231,7 +231,7 @@
 					</p>
 					<p><span id="anchfrequency", class="label label-warning">DŮLEŽITÉ</span>
 					<br />
-					Frekvence opakování by neměla být větší než jeden pracovní cyklus LSM, ve kterém se provádí více měření, které se průměrují do konečného výsledku odeslaného na rozhraní. Pokud se např. průměruje 1024 hodnot, tak to při pracovní fekvenci 3200 scan/sec znamená, že vzorkovací perioda by měla být cca 350 ms nebo větší. Přijde li požadavek na měření v okamžiku, kdy předchozí měření není dokončeno, jednotka vrátí <b>chybová odpověď</b>. Počet průměrovaných skenů v jednom měření je nastavitelný.
+					Frekvence opakování by neměla být větší než jeden pracovní cyklus LSM, ve kterém se provádí více měření, které se průměrují do konečného výsledku odeslaného na rozhraní. Pokud se např. průměruje 1024 hodnot, tak to při pracovní frekvenci 3200 scan/sec znamená, že vzorkovací perioda by měla být cca 350 ms nebo větší. Přijde li požadavek na měření v okamžiku, kdy předchozí měření není dokončeno, jednotka vrátí <b>chybová odpověď</b>. Počet průměrovaných skenů v jednom měření je nastavitelný.
 					</p>
 					<hr />
 					<table class="withoutBorder">
@@ -282,7 +282,7 @@
 					<hr />
 					<p />
 					<p>*) Vrací se následující seznam položek oddělených čárkou:<br />
-					■command response (0STS), ■device number (1000), ■"A", ▪ program number, ■value [mm], ■status (1025 = calibrated + measuring), ■error status (0 = no error), ■samples count in one measuremnnt.
+					■command response (0STS), ■device number (1000), ■"A", ▪ program number, ■value [mm], ■status (1025 = calibrated + measuring), ■error status (0 = no error), ■samples count in one measurement.
 					</p>
 					
 					<h2>Odkazy a další informace</h2>
@@ -314,7 +314,7 @@
                     <p>Obsah těchto stránek je určen pro poskytování aplikační podpory. Jde o prezentaci podrobnějších informací k některým produktům o demonstraci příkladů úspěšných řešení.
 					<br />  
 					Stránky poskytují doplňující informace k hlavním stránkám společnosti 
-					<a href="http://www.mitutoyo.cz" title="Email">www.mitutoyo.cz</a>.</p>                    
+					<a href="http://www.mitutoyo.eu/cz" title="Email">www.mitutoyo.eu/cz</a>.</p>                    
                 </div>
                 
                 <div class="span3" id="footerArea2">

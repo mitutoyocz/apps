@@ -114,7 +114,7 @@
 					
 					<h2>Datová komunikace a programová obsluha EJ-counterů</h2>
 					
-					<p>V současném světe je zcela běžné, že po elektronických zařízeních vyžadujeme vysoký stupeň interakce s okolím a samozřejmě i jistý komfort při jejich ovládání a zpracování dat. V případě EJ-counterů jsou tyto požadavky zajištěny prostřednictvím přídavných komunikačních modulů. Typy komunikačních modulů a základní instrukce pro jejich montáž (zakončovací člen!) jsou uvedeny v <a href="EjCounterApp.html"><b>prvním z článků této série</b></a>.
+					<p>V současném světě je zcela běžné, že po elektronických zařízeních vyžadujeme vysoký stupeň interakce s okolím a samozřejmě i jistý komfort při jejich ovládání a zpracování dat. V případě EJ-counterů jsou tyto požadavky zajištěny prostřednictvím přídavných komunikačních modulů. Typy komunikačních modulů a základní instrukce pro jejich montáž (zakončovací člen!) jsou uvedeny v <a href="EjCounterApp.html"><b>prvním z článků této série</b></a>.
 					</p>
 					<p>Všechny typy komunikačních jednotek dovolují čtení aktuálních dat, čtení uložených hodnot nastavení a jejich zápis. Jednoduše řečeno, komunikační jednotky umožňují plné ovládání připojené sady counterů z externího systému. Připomeňme, že <b>maximální sestava je osm counterů (= až 16 snímačů) na jeden komunikační modul</b>. Takovýchto bloků pak může být v reálném systému tolik, kolik je potřeba.
 					</p>
@@ -128,7 +128,7 @@
 					
 					<h3>Virtual Com Port</h3>
 					
-					<p>Po připojení modulů k PC se systémem Windows, které je připojené k internetu, je ve většině případů automatiky nalezen a nainstalován odpovídající driver. Toto je dobré si ověřit ve <b>Správci zařízení</b> (Device manager), kde se připojené zařízení zobrazí takto
+					<p>Po připojení modulů k PC se systémem Windows, které je připojené k internetu, je ve většině případů automaticky nalezen a nainstalován odpovídající driver. Toto je dobré si ověřit ve <b>Správci zařízení</b> (Device manager), kde se připojené zařízení zobrazí takto
 					</p>
 
 					<p>Pro další je důležité si zapamatoval přiřazené pojmenování komunikačního portu, v našem případě je to COM10.
@@ -137,7 +137,7 @@
 
 					<h3>Sériový terminál</h3>
 					
-					<p>První pokus o výměnu dat může udělat opravdu každý. Potřebuje k tomu nástroj, který je nazýván Sériový terminál a je na internetu k dispozici zdarma. Známý je například <a href="https://realterm.sourceforge.io/Realterm</a>, velmi intuitivní je též <a href="drivers/SerialTerminal_ML.zip">Sériový terminál Mitutoyo</a> (nástroj z balíku MeasurLink), který se nemusí ani instalovat, stačí rozbalit kamkoliv (pouze 2 soubory!).
+					<p>První pokus o výměnu dat může udělat opravdu každý. Potřebuje k tomu nástroj, který je nazýván Sériový terminál a je na internetu k dispozici zdarma. Známý je například <a href="https://sourceforge.net/projects/realterm/">RealTerm</a>, velmi intuitivní je též <a href="drivers/SerialTerminal_ML.zip">Sériový terminál Mitutoyo</a> (nástroj z balíku programu Mitutoyo <a href="https://measurlink.com/">MeasurLink</a>), který se nemusí ani instalovat, stačí rozbalit kamkoliv (pouze 2 soubory!) a přímo spustit EXE soubor.
 					</p>
 					
 					<p>Jako první je zde třeba zvolit komunikační port (zjištěný v předchozím kroku) a nastavit parametry komunikace, které zrovna u jednotky pro EJ countery nejsou úplně typické:<br />
@@ -210,7 +210,7 @@
 						</tr>
 						<tr>
 						<td>1</td>
-						<td>Přednastevní hodnoty PRESET do counteru</td>
+						<td>Přednastavní hodnoty PRESET do counteru</td>
 						<td>Tlačítky z panelu</td>
 						<td>0011</td>
 						<td>SPR,0011,+0010900000</td>
@@ -244,18 +244,18 @@
 					</table>
 					
 					<br />
-					<p><i><b>(1)</b> Při realizaci <a href="EjCounterInterface1.html">předchozí úlohy</a> jsme stav měření vyhodnocovali jen pohledem "ve správný okamžik". V zelenám komentáři o trigrování je pak "správný okamžik" uveden jako stisk tlačítka (šlapky) potvrzující, že díl je správně založen a že výsledná hodnota resp. stav na IO vývodech je platný.<br />V naší aktuální úloze je okamžik trigrování jednoznačně dán okamžikem vyslání příkazu do komunikační jednotky, což se stane na základě stisknutí příslušného tlačítka na klávesnici počítače.</i>
+					<p><i><b>(1)</b> Při realizaci <a href="EjCounterInterface1.html">předchozí úlohy</a> jsme stav měření vyhodnocovali jen pohledem "ve správný okamžik". V zeleném komentáři o trigrování je pak "správný okamžik" uveden jako stisk tlačítka (šlapky) potvrzující, že díl je správně založen a že výsledná hodnota resp. stav na IO vývodech je platný.<br />V naší aktuální úloze je okamžik trigrování jednoznačně dán okamžikem vyslání příkazu do komunikační jednotky, což se stane na základě stisknutí příslušného tlačítka na klávesnici počítače.</i>
 					</p>
 					
 					<h3>První program</h3>
-					<p>Protože celý systém komponent EJ-counteru dovoluje ovládat <b>všechna nastavení</b> pomocí datového rozhraní, je tak možné vytvářet velmi výkonné a sofistikované mařící systémy tak, že veškerá logika a prezentace výsledků je realizována programově v připojených počítačích a snímače s čítači budou tvořit jen technologické rozhraní a vlastní výkonnou část. Obrazně řečeno - <b>počítač bude mozkem a snímače spolu s čítači budou výkonnými orgány při realizaci měřících úloh</b>.
+					<p>Protože celý systém komponent EJ-counteru dovoluje ovládat <b>všechna nastavení</b> pomocí datového rozhraní, je tak možné vytvářet velmi výkonné a sofistikované měřící systémy tak, že veškerá logika a prezentace výsledků je realizována programově v připojených počítačích a snímače s čítači budou tvořit jen technologické rozhraní a vlastní výkonnou část. Obrazně řečeno - <b>počítač bude mozkem a snímače spolu s čítači budou výkonnými orgány při realizaci měřících úloh</b>.
 					</p>
 					
 					<div class="alert alert-success">     
 						<p>Ukázky programu a programové příklady ke stažení jsou realizovány v jazyku <b>Python 3</b>. Důvodem k použití tohoto jazyka je zejména skutečnost, že kód je přenositelný na Linux, což může být pro mnoho aplikací velkou výhodou.
 						</p>
 						<p><b>DŮLEŽITÉ:</b><br />
-						<b>1) změňte přiřazení COM portu na pátém řádku PORT_NUMBER = 'COM10' na port skutečně použitý na vašem počítači</b><br />
+						<b>1) změňte přiřazení COM portu na čtvrtém řádku PORT_NUMBER = 'COM10' na port skutečně použitý na vašem počítači</b><br />
 						<b>2) </b>uvedený <b>kód je absolutně minimalistický.</b> Program nemá grafické uživatelské rozhraní (GUI), ovládá se tlačítky klávesnice <b>(P, R, Q)</b>, není provedeno rozdělení a formátování dat ani ošetření chyb. Je to proto, aby program s co nejmenším objemem kódu ukázal základní principy komunikace a nabídl nezbytný základ pro další práci.
 						</p>
 					</div>	
@@ -338,7 +338,7 @@ except:
 					<h4>3) Měření</h4>
 					<p>Ve fázi měření je prováděno rutinní vkládání výrobků do měřícího systému. Po řádném založení je provedeno odečtení hodnoty stisknutím tlačítka R <i>(Read)</i>. Snímač vrací odpověď s aktuální hodnotou a s výsledkem tolerančního vyhodnocení, např. <b>GCJ,0011,0,+0011093600,L1,00</b> pro první díl.
 					</p>
-					<p>+0011093600 = 11,0936 mm<br />
+					<p>+0011093600 = 110,936 mm<br />
 					L1 =  NOK OK- (L3 = OK, L5 = NOT OK+)
 					</p>
 
@@ -355,7 +355,7 @@ except:
 					</p>
 					
 					<h4>Toleranční vyhodnocení</h4>
-					<p>Při použití vyhodnocení tolerancí v EJ counteru lze samozřejmě toleranční meze i samotné tolerování nastavit pomocí komunikačního modulu obdobně jako jsme nastavili hodnotu <i>Preset<>/i. Zároveň s tím je ale možné tyto parametry nastavovat i přímo z panelu jednotky. To nabízí širokou škálu scénářů použití - lze například napsat program, který přebírá a zpracovává výsledky vyhodnocení Lx, přičemž hodnoty mezí lze v případě potřeby měnit tlačítky na jednotce EJ counteru, nebo pomocí nastavovacího programu <i>LG Quick Setup Tool</i>. Tak lze např. zjednodušit samotný výkonný program a snížit práci spojenou s programováním speciální aplikace.
+					<p>Při použití vyhodnocení tolerancí v EJ counteru lze samozřejmě toleranční meze i samotné tolerování nastavit pomocí komunikačního modulu obdobně jako jsme nastavili hodnotu <i>Preset</i>. Zároveň s tím je ale možné tyto parametry nastavovat i přímo z panelu jednotky. To nabízí širokou škálu scénářů použití - lze například napsat program, který přebírá a zpracovává výsledky vyhodnocení Lx, přičemž hodnoty mezí lze v případě potřeby měnit tlačítky na jednotce EJ counteru, nebo pomocí nastavovacího programu <i>LG Quick Setup Tool</i>. Tak lze např. zjednodušit samotný výkonný program a snížit práci spojenou s programováním speciální aplikace.
 					</p>
 					
 					<h3>Výpis výstupů programu v CMD okně</h3>
@@ -386,7 +386,7 @@ Program was terminated - Q-key was pressed by the user.
 					<br />
 					
 					<div class="alert alert-info">     
-						<p><b>Nechcete programovat, a přesto byte si to rádi zkusili?</b> V takovém případě si můžete stáhnout mírně upravený zkompilovaný kód a ten přímo bez instalace spustit na svém počítači.
+						<p><b>Nechcete programovat, a přesto byste si to rádi zkusili?</b> V takovém případě si můžete stáhnout mírně upravený zkompilovaný kód a ten přímo bez instalace spustit na svém počítači.
 						</p>
 						<ul>
 							<li>Stáhněte <a href="./docs/EJ_counter_basic.zip">komprimovaný balíček</a> (pokud vám to bezpečnostní politika dovolí - obsahuje EXE) a rozbalte ho do nějakého adresáře.</li>
@@ -398,7 +398,7 @@ Program was terminated - Q-key was pressed by the user.
 					</div>
 					
 					<h2>Odkazy a další informace</h2>
-					<p><a href="EEgEhCounterApp.html">Aplikace s lineárními snímači a EG (EH) countery</a></p>
+					<p><a href="EgEhCounterApp.html">Aplikace s lineárními snímači a EG (EH) countery</a></p>
 					<p><a href="EjCounterApp.html">Nová řada lineárních snímačů a EJ counterů</a></p>
 					<p><a href="EjCounterInterface1.html">Připojení a komunikace EJ-counterů s prostředím, díl 1: Použití EJ-counterů s připojením přes IO rozhraní</a></p>
 					<p><a href="EjCounterInterface3.html">Připojení a komunikace EJ-counterů s prostředím, díl 3: Demonstrační projekt</a></p>
@@ -413,70 +413,9 @@ Program was terminated - Q-key was pressed by the user.
 
     <div id="footerOuterSeparator"></div>
 
-<div id="divFooter" class="footerArea">
+<!-- Jekyll include (Jekyll works on GitHub pages automaticaly) -->
+{% include footer.html %}
 
-        <div class="divPanel">
-
-            <div class="row-fluid">
-                <div class="span3" id="footerArea1">
-                
-                    <h3>O těchto stránkách</h3>
-
-                    <p>Obsah těchto stránek je určen pro poskytování aplikační podpory. Jde o prezentaci podrobnějších informací k některým produktům o demonstraci příkladů úspěšných řešení.
-					<br />  
-					Stránky poskytují doplňující informace k hlavním stránkám společnosti 
-					<a href="http://www.mitutoyo.cz" title="Email">www.mitutoyo.cz</a>.</p>                    
-                </div>
-                
-                <div class="span3" id="footerArea2">
-				
-                </div>
-                
-                <div class="span3" id="footerArea3">
-                </div>
-                
-                <div class="span3" id="footerArea4">
-
-                    <h3>Mitutoyo Česko s.r.o.</h3>  
-                                                               
-                    <ul id="contact-info">
-                    <li>                                    
-                        <i class="general foundicon-phone icon"></i>
-                        <span class="field">Tel.:</span>
-                        <br />
-                        +420 702 166 237                                                           
-                    </li>
-                    <li>
-                        <i class="general foundicon-mail icon"></i>
-                        <span class="field">Email:</span>
-                        <br />
-                        <a href="mailto:m.marusak@mitutoyo.cz" title="Email">m.marusak@mitutoyo.cz</a>
-                    </li>
-                    <li>
-                        <i class="general foundicon-home icon" style="margin-bottom:50px"></i>
-                        <span class="field">Adresa:</span>
-                        <br />
-                        Dubská 1635<br />
-                        415 01 Teplice<br />
-                        Česká republika
-                    </li>
-                    </ul>
-
-                </div>
-            </div>
-
-            <br /><br />
-            <div class="row-fluid">
-                <div class="span12">
-                    <p class="copyright">
-                        Copyright © 2017 Mitutoyo Česko s.r.o. Všechna práva vyhrazena.
-                    </p>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</div>
 <br />
 
 <script src="scripts/jquery.min.js" type="text/javascript"></script> 
